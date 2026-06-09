@@ -1,0 +1,142 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("images/sun.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/* Center main div */
+.main {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.parent{
+width: 70vw;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/* Search box container */
+.search {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* Input field */
+.search input {
+    padding: 20px 40px 20px 20px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    width: 40vw;
+    height: 6vh;
+    outline: none;
+}
+
+/* Search icon */
+.search i {
+    position: absolute;
+    right: 15px;
+    color: gray;
+    cursor: pointer;
+}
+
+.result{
+    padding: 20px;
+    text-align: center;
+}
+
+.result .first-child{
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.result .first-child img{
+    height: 5rem;
+    width: 5rem;
+}
+.result  h2{
+    font-size: 55px;
+}
+.result .first-child h3{
+    font-size: 50px;
+}
+
+.time{
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    margin-top: 10px;
+}
+.time  h2{
+    font-size: 30px;
+}
+.time  p{
+    font-size: 20px;
+    color: lightslategray;
+}
+
+
+.moreexp{
+    display: flex;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
+    height: 20rem;
+    width: 20rem;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.moreexp .humid{
+    background-color: lightgray;
+    border-radius: 20px;
+    height: 8rem;
+    width: 8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.moreexp .humid p{
+    font-size: 30px;
+}
+
+
+.moreexp .wind{
+    background-color: lightgray;
+    border-radius: 20px;
+    height: 8rem;
+    width: 8rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.moreexp .wind p{
+    font-size: 20px;
+}
